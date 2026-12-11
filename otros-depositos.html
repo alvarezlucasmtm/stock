@@ -69,12 +69,12 @@ tbody tr:hover{background:#f9f9f9;}
       <img src="logo-otros.jpg" alt="La Campechana" style="height:56px;width:auto;object-fit:contain;border-radius:6px;">
       <div>
         <div class="hdr-title">Otros Depositos</div>
-        <div class="hdr-sub">Stock disponible = Stock total &minus; Pedidos comprometidos activos (5 pedidos)</div>
+        <div class="hdr-sub">Stock disponible = Stock total &minus; Pedidos comprometidos activos (6 pedidos)</div>
       </div>
     </div>
     <div style="display:flex;align-items:center;gap:8px;">
       <button id="theme-toggle" onclick="toggleTheme()" style="font-size:12px;color:#888;background:#f5f5f5;padding:6px 13px;border-radius:20px;white-space:nowrap;border:none;cursor:pointer;font-weight:600;">&#127769; Modo oscuro</button>
-      <div class="ts">&#9201; 11/12/2026 13:18</div>
+      <div class="ts">&#9201; 11/12/2026 13:22</div>
     </div>
   </div>
   <div class="banner"><div class="dot"></div>Auto-actualizaci&oacute;n cada 5 minutos. Pr&oacute;xima recarga autom&aacute;tica en breve.</div>
@@ -96,7 +96,7 @@ tbody tr:hover{background:#f9f9f9;}
     
   </div>
   <div class="tabs">
-    <button class="tab-btn active" onclick="showTab('tab-pedidos',this)">&#128221; Pedidos Activos (<span id="cnt-tab-pedidos">5</span>)</button>
+    <button class="tab-btn active" onclick="showTab('tab-pedidos',this)">&#128221; Pedidos Activos (<span id="cnt-tab-pedidos">6</span>)</button>
     <button class="tab-btn" onclick="showTab('tab-entregas',this)">&#128666; Entregas Directas (<span id="cnt-tab-entregas">1</span>)</button>
     <button class="tab-btn" onclick="showTab('tab-depprod',this)">&#128230; Productos por Dep&oacute;sito</button>
   </div>
@@ -115,7 +115,7 @@ tbody tr:hover{background:#f9f9f9;}
         
     </div>
     <div class="card">
-      <div class="card-hdr">Pedidos Activos Otros Depositos &mdash; <span id="cnt-pedidos">5</span> pedidos &nbsp;<small style="font-weight:400;color:#aaa;">(clic en fila para ver productos)</small></div>
+      <div class="card-hdr">Pedidos Activos Otros Depositos &mdash; <span id="cnt-pedidos">6</span> pedidos &nbsp;<small style="font-weight:400;color:#aaa;">(clic en fila para ver productos)</small></div>
       <div style="overflow-x:auto;">
       <table id="tbl-pedidos">
         <thead><tr>
@@ -123,7 +123,25 @@ tbody tr:hover{background:#f9f9f9;}
           <th>Dep&oacute;sito</th><th>Transportista</th><th style="text-align:right;">Total</th>
           <th style="text-align:center;">Estado</th><th>Tipo</th><th></th>
         </tr></thead>
-        <tbody id='p-head-1' data-tipo='Camión completo monoproducto' data-deposito='venta directa'><tr onclick='toggle(1)' style='cursor:pointer;border-bottom:1px solid #eee;'>
+        <tbody id='p-head-1' data-tipo='Camión completo monoproducto' data-deposito='proyecto rojas'><tr onclick='toggle(1)' style='cursor:pointer;border-bottom:1px solid #eee;'>
+  <td style='padding:10px 14px;font-weight:700;'><a href='https://gestionlacampechana.com.ar/pedidos/2870' target='_blank' rel='noopener' onclick='event.stopPropagation()' style='color:#3a86ff;text-decoration:none;' title='Ver e imprimir el pedido original'>#2870</a></td>
+  <td style='padding:10px 14px;font-size:12px;color:#888;'>2026-12-11</td>
+  <td style='padding:10px 14px;font-weight:600;font-size:13px;'>Mayorista Roman, Ezequiel</td>
+  <td style='padding:10px 14px;font-size:12px;color:#888;'>Belen Manfrino</td>
+  <td style='padding:10px 14px;font-size:12px;'>Libertad - Buenos Aires</td>
+  <td style='padding:10px 14px;font-size:12px;'>Proyecto Rojas</td>
+  <td style='padding:10px 14px;font-size:12px;'>Sin asignar</td>
+  <td style='padding:10px 14px;font-weight:700;text-align:right;'>$ 18.532.800</td>
+  <td style='padding:10px 14px;text-align:center;' title=''><span style='background:#e09020;color:#fff;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:700;white-space:nowrap;'>PENDIENTE</span></td>
+  <td style='padding:10px 14px;font-size:12px;'>Camión completo monoproducto</td>
+  <td style='padding:10px 14px;text-align:center;color:#bbb;white-space:nowrap;'><button onclick="event.stopPropagation();ordenCarga('2870')" title='Generar orden de carga' style='background:none;border:1px solid #ccc;border-radius:6px;padding:2px 6px;cursor:pointer;font-size:13px;margin-right:6px;'>&#128424;</button>&#9654;</td>
+</tr></tbody>
+<tbody id='p-det-1' style='display:none;'><tr style='background:#f8f9fa;'><td colspan='11' style='padding:10px 10px 10px 30px;'>
+  <div style='margin-bottom:10px;'><button onclick="ordenCarga('2870')" style='background:#1D9E75;color:#fff;border:none;border-radius:8px;padding:7px 14px;font-size:12px;font-weight:700;cursor:pointer;'>&#128424; Generar orden de carga</button></div>
+  <table style='width:100%;border-collapse:collapse;margin-bottom:10px;background:#eef3ff;border-radius:6px;border:1px solid #d0dcff;'><tr><td style='padding:6px 14px;font-size:12px;color:#888;font-weight:600;width:130px;'>&#128205; Direcci&oacute;n</td><td style='padding:6px 14px;font-size:12px;'>Escobar 2341, Villa Spada, Libertad, Partido de Merlo, Buenos Aires, 1716, Argentina</td></tr></table>
+  <table style='width:100%;border-collapse:collapse;margin:0;'><thead><tr style='background:#eee;'><th style='padding:6px 14px;font-size:11px;text-align:left;color:#666;font-weight:700;'>Producto</th><th style='padding:6px 14px;font-size:11px;text-align:right;color:#666;font-weight:700;'>Cantidad</th></tr></thead><tbody><tr><td style='padding:5px 14px;font-size:12px;'>LECHE LA CAMPECHANA ENTERA CARTON X 1L (8U)</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:600;'>14.976</td></tr></tbody></table>
+</td></tr></tbody>
+<tbody id='p-head-2' data-tipo='Camión completo monoproducto' data-deposito='venta directa'><tr onclick='toggle(2)' style='cursor:pointer;border-bottom:1px solid #eee;'>
   <td style='padding:10px 14px;font-weight:700;'><a href='https://gestionlacampechana.com.ar/pedidos/2860' target='_blank' rel='noopener' onclick='event.stopPropagation()' style='color:#3a86ff;text-decoration:none;' title='Ver e imprimir el pedido original'>#2860</a></td>
   <td style='padding:10px 14px;font-size:12px;color:#888;'>2026-12-10</td>
   <td style='padding:10px 14px;font-weight:600;font-size:13px;'>Productos Calex Mendoza</td>
@@ -136,12 +154,12 @@ tbody tr:hover{background:#f9f9f9;}
   <td style='padding:10px 14px;font-size:12px;'>Camión completo monoproducto</td>
   <td style='padding:10px 14px;text-align:center;color:#bbb;white-space:nowrap;'><button onclick="event.stopPropagation();ordenCarga('2860')" title='Generar orden de carga' style='background:none;border:1px solid #ccc;border-radius:6px;padding:2px 6px;cursor:pointer;font-size:13px;margin-right:6px;'>&#128424;</button>&#9654;</td>
 </tr></tbody>
-<tbody id='p-det-1' style='display:none;'><tr style='background:#f8f9fa;'><td colspan='11' style='padding:10px 10px 10px 30px;'>
+<tbody id='p-det-2' style='display:none;'><tr style='background:#f8f9fa;'><td colspan='11' style='padding:10px 10px 10px 30px;'>
   <div style='margin-bottom:10px;'><button onclick="ordenCarga('2860')" style='background:#1D9E75;color:#fff;border:none;border-radius:8px;padding:7px 14px;font-size:12px;font-weight:700;cursor:pointer;'>&#128424; Generar orden de carga</button></div>
   <table style='width:100%;border-collapse:collapse;margin-bottom:10px;background:#eef3ff;border-radius:6px;border:1px solid #d0dcff;'><tr><td style='padding:6px 14px;font-size:12px;color:#888;font-weight:600;width:130px;'>&#128205; Direcci&oacute;n</td><td style='padding:6px 14px;font-size:12px;'>GENERAL ALVEAR - ALBOX Y PTE ILLIA</td></tr></table>
   <table style='width:100%;border-collapse:collapse;margin:0;'><thead><tr style='background:#eee;'><th style='padding:6px 14px;font-size:11px;text-align:left;color:#666;font-weight:700;'>Producto</th><th style='padding:6px 14px;font-size:11px;text-align:right;color:#666;font-weight:700;'>Cantidad</th></tr></thead><tbody><tr><td style='padding:5px 14px;font-size:12px;'>BOLSAS DE AZUCAR X 50KG</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:600;'>600</td></tr></tbody></table>
 </td></tr></tbody>
-<tbody id='p-head-2' data-tipo='Camión completo monoproducto' data-deposito='venta directa'><tr onclick='toggle(2)' style='cursor:pointer;border-bottom:1px solid #eee;background:#fffaf5;'>
+<tbody id='p-head-3' data-tipo='Camión completo monoproducto' data-deposito='venta directa'><tr onclick='toggle(3)' style='cursor:pointer;border-bottom:1px solid #eee;background:#fffaf5;'>
   <td style='padding:10px 14px;font-weight:700;'><a href='https://gestionlacampechana.com.ar/pedidos/2752' target='_blank' rel='noopener' onclick='event.stopPropagation()' style='color:#3a86ff;text-decoration:none;' title='Ver e imprimir el pedido original'>#2752</a><br><small style='color:#e09020;font-size:10px;font-weight:600;'>&#9888; 10 dias</small></td>
   <td style='padding:10px 14px;font-size:12px;color:#888;'>2026-12-01</td>
   <td style='padding:10px 14px;font-weight:600;font-size:13px;'>Cereales Dani, Maria Rosvinda Gutierres Zapata</td>
@@ -154,12 +172,12 @@ tbody tr:hover{background:#f9f9f9;}
   <td style='padding:10px 14px;font-size:12px;'>Camión completo monoproducto</td>
   <td style='padding:10px 14px;text-align:center;color:#bbb;white-space:nowrap;'><button onclick="event.stopPropagation();ordenCarga('2752')" title='Generar orden de carga' style='background:none;border:1px solid #ccc;border-radius:6px;padding:2px 6px;cursor:pointer;font-size:13px;margin-right:6px;'>&#128424;</button>&#9654;</td>
 </tr></tbody>
-<tbody id='p-det-2' style='display:none;'><tr style='background:#f8f9fa;'><td colspan='11' style='padding:10px 10px 10px 30px;'>
+<tbody id='p-det-3' style='display:none;'><tr style='background:#f8f9fa;'><td colspan='11' style='padding:10px 10px 10px 30px;'>
   <div style='margin-bottom:10px;'><button onclick="ordenCarga('2752')" style='background:#1D9E75;color:#fff;border:none;border-radius:8px;padding:7px 14px;font-size:12px;font-weight:700;cursor:pointer;'>&#128424; Generar orden de carga</button></div>
   <table style='width:100%;border-collapse:collapse;margin-bottom:10px;background:#eef3ff;border-radius:6px;border:1px solid #d0dcff;'><tr><td style='padding:6px 14px;font-size:12px;color:#888;font-weight:600;width:130px;'>&#128205; Direcci&oacute;n</td><td style='padding:6px 14px;font-size:12px;'>9 de abril, salta 1778, Lomas de Zamora</td></tr></table>
   <table style='width:100%;border-collapse:collapse;margin:0;'><thead><tr style='background:#eee;'><th style='padding:6px 14px;font-size:11px;text-align:left;color:#666;font-weight:700;'>Producto</th><th style='padding:6px 14px;font-size:11px;text-align:right;color:#666;font-weight:700;'>Cantidad</th></tr></thead><tbody><tr><td style='padding:5px 14px;font-size:12px;'>BOLSAS DE AZUCAR X 50KG AL PISO</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:600;'>600</td></tr></tbody></table>
 </td></tr></tbody>
-<tbody id='p-head-3' data-tipo='Entrega directa' data-deposito='venta directa'><tr onclick='toggle(3)' style='cursor:pointer;border-bottom:1px solid #eee;background:#fffaf5;'>
+<tbody id='p-head-4' data-tipo='Entrega directa' data-deposito='venta directa'><tr onclick='toggle(4)' style='cursor:pointer;border-bottom:1px solid #eee;background:#fffaf5;'>
   <td style='padding:10px 14px;font-weight:700;'><a href='https://gestionlacampechana.com.ar/pedidos/2641' target='_blank' rel='noopener' onclick='event.stopPropagation()' style='color:#3a86ff;text-decoration:none;' title='Ver e imprimir el pedido original'>#2641</a><br><small style='color:#e09020;font-size:10px;font-weight:600;'>&#9888; 21 dias</small></td>
   <td style='padding:10px 14px;font-size:12px;color:#888;'>2026-11-20</td>
   <td style='padding:10px 14px;font-weight:600;font-size:13px;'>Jose Ferre</td>
@@ -172,12 +190,12 @@ tbody tr:hover{background:#f9f9f9;}
   <td style='padding:10px 14px;font-size:12px;'>Entrega directa</td>
   <td style='padding:10px 14px;text-align:center;color:#bbb;white-space:nowrap;'><button onclick="event.stopPropagation();ordenCarga('2641')" title='Generar orden de carga' style='background:none;border:1px solid #ccc;border-radius:6px;padding:2px 6px;cursor:pointer;font-size:13px;margin-right:6px;'>&#128424;</button>&#9654;</td>
 </tr></tbody>
-<tbody id='p-det-3' style='display:none;'><tr style='background:#f8f9fa;'><td colspan='11' style='padding:10px 10px 10px 30px;'>
+<tbody id='p-det-4' style='display:none;'><tr style='background:#f8f9fa;'><td colspan='11' style='padding:10px 10px 10px 30px;'>
   <div style='margin-bottom:10px;'><button onclick="ordenCarga('2641')" style='background:#1D9E75;color:#fff;border:none;border-radius:8px;padding:7px 14px;font-size:12px;font-weight:700;cursor:pointer;'>&#128424; Generar orden de carga</button></div>
   <table style='width:100%;border-collapse:collapse;margin-bottom:10px;background:#eef3ff;border-radius:6px;border:1px solid #d0dcff;'><tr><td style='padding:6px 14px;font-size:12px;color:#888;font-weight:600;width:130px;'>&#128205; Direcci&oacute;n</td><td style='padding:6px 14px;font-size:12px;'>los vallistas tucuman</td></tr></table>
   <table style='width:100%;border-collapse:collapse;margin:0;'><thead><tr style='background:#eee;'><th style='padding:6px 14px;font-size:11px;text-align:left;color:#666;font-weight:700;'>Producto</th><th style='padding:6px 14px;font-size:11px;text-align:right;color:#666;font-weight:700;'>Cantidad</th></tr></thead><tbody><tr><td style='padding:5px 14px;font-size:12px;'>BOLSAS DE AZUCAR X 50KG AL PISO</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:600;'>1.200</td></tr></tbody></table>
 </td></tr></tbody>
-<tbody id='p-head-4' data-tipo='Retiro en Depósito' data-deposito='la tablada'><tr onclick='toggle(4)' style='cursor:pointer;border-bottom:1px solid #eee;background:#fffaf5;'>
+<tbody id='p-head-5' data-tipo='Retiro en Depósito' data-deposito='la tablada'><tr onclick='toggle(5)' style='cursor:pointer;border-bottom:1px solid #eee;background:#fffaf5;'>
   <td style='padding:10px 14px;font-weight:700;'><a href='https://gestionlacampechana.com.ar/pedidos/2563' target='_blank' rel='noopener' onclick='event.stopPropagation()' style='color:#3a86ff;text-decoration:none;' title='Ver e imprimir el pedido original'>#2563</a><br><small style='color:#e09020;font-size:10px;font-weight:600;'>&#9888; 24 dias</small></td>
   <td style='padding:10px 14px;font-size:12px;color:#888;'>2026-11-17</td>
   <td style='padding:10px 14px;font-weight:600;font-size:13px;'>Lucas Sosa</td>
@@ -190,12 +208,12 @@ tbody tr:hover{background:#f9f9f9;}
   <td style='padding:10px 14px;font-size:12px;'>Retiro en Depósito</td>
   <td style='padding:10px 14px;text-align:center;color:#bbb;white-space:nowrap;'><button onclick="event.stopPropagation();ordenCarga('2563')" title='Generar orden de carga' style='background:none;border:1px solid #ccc;border-radius:6px;padding:2px 6px;cursor:pointer;font-size:13px;margin-right:6px;'>&#128424;</button>&#9654;</td>
 </tr></tbody>
-<tbody id='p-det-4' style='display:none;'><tr style='background:#f8f9fa;'><td colspan='11' style='padding:10px 10px 10px 30px;'>
+<tbody id='p-det-5' style='display:none;'><tr style='background:#f8f9fa;'><td colspan='11' style='padding:10px 10px 10px 30px;'>
   <div style='margin-bottom:10px;'><button onclick="ordenCarga('2563')" style='background:#1D9E75;color:#fff;border:none;border-radius:8px;padding:7px 14px;font-size:12px;font-weight:700;cursor:pointer;'>&#128424; Generar orden de carga</button></div>
   <table style='width:100%;border-collapse:collapse;margin-bottom:10px;background:#eef3ff;border-radius:6px;border:1px solid #d0dcff;'><tr><td style='padding:6px 14px;font-size:12px;color:#888;font-weight:600;width:130px;'>&#128205; Direcci&oacute;n</td><td style='padding:6px 14px;font-size:12px;'>Pola 3183</td></tr></table>
   <table style='width:100%;border-collapse:collapse;margin:0;'><thead><tr style='background:#eee;'><th style='padding:6px 14px;font-size:11px;text-align:left;color:#666;font-weight:700;'>Producto</th><th style='padding:6px 14px;font-size:11px;text-align:right;color:#666;font-weight:700;'>Cantidad</th></tr></thead><tbody><tr><td style='padding:5px 14px;font-size:12px;'>ACEITE DE GIRASOL LA CAMPECHANA X 900ML (12U)</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:600;'>1.260</td></tr></tbody></table>
 </td></tr></tbody>
-<tbody id='p-head-5' data-tipo='Retiro en Depósito' data-deposito='la tablada'><tr onclick='toggle(5)' style='cursor:pointer;border-bottom:1px solid #eee;background:#fffaf5;'>
+<tbody id='p-head-6' data-tipo='Retiro en Depósito' data-deposito='la tablada'><tr onclick='toggle(6)' style='cursor:pointer;border-bottom:1px solid #eee;background:#fffaf5;'>
   <td style='padding:10px 14px;font-weight:700;'><a href='https://gestionlacampechana.com.ar/pedidos/2525' target='_blank' rel='noopener' onclick='event.stopPropagation()' style='color:#3a86ff;text-decoration:none;' title='Ver e imprimir el pedido original'>#2525</a><br><small style='color:#e09020;font-size:10px;font-weight:600;'>&#9888; 25 dias</small></td>
   <td style='padding:10px 14px;font-size:12px;color:#888;'>2026-11-16</td>
   <td style='padding:10px 14px;font-weight:600;font-size:13px;'>Tekila Drink</td>
@@ -208,7 +226,7 @@ tbody tr:hover{background:#f9f9f9;}
   <td style='padding:10px 14px;font-size:12px;'>Retiro en Depósito</td>
   <td style='padding:10px 14px;text-align:center;color:#bbb;white-space:nowrap;'><button onclick="event.stopPropagation();ordenCarga('2525')" title='Generar orden de carga' style='background:none;border:1px solid #ccc;border-radius:6px;padding:2px 6px;cursor:pointer;font-size:13px;margin-right:6px;'>&#128424;</button>&#9654;</td>
 </tr></tbody>
-<tbody id='p-det-5' style='display:none;'><tr style='background:#f8f9fa;'><td colspan='11' style='padding:10px 10px 10px 30px;'>
+<tbody id='p-det-6' style='display:none;'><tr style='background:#f8f9fa;'><td colspan='11' style='padding:10px 10px 10px 30px;'>
   <div style='margin-bottom:10px;'><button onclick="ordenCarga('2525')" style='background:#1D9E75;color:#fff;border:none;border-radius:8px;padding:7px 14px;font-size:12px;font-weight:700;cursor:pointer;'>&#128424; Generar orden de carga</button></div>
   <table style='width:100%;border-collapse:collapse;margin-bottom:10px;background:#eef3ff;border-radius:6px;border:1px solid #d0dcff;'><tr><td style='padding:6px 14px;font-size:12px;color:#888;font-weight:600;width:130px;'>&#128205; Direcci&oacute;n</td><td style='padding:6px 14px;font-size:12px;'>Jose Hernandez 5506, ESQUINA ECHAURRI - LAFERRERE</td></tr></table>
   <table style='width:100%;border-collapse:collapse;margin:0;'><thead><tr style='background:#eee;'><th style='padding:6px 14px;font-size:11px;text-align:left;color:#666;font-weight:700;'>Producto</th><th style='padding:6px 14px;font-size:11px;text-align:right;color:#666;font-weight:700;'>Cantidad</th></tr></thead><tbody><tr><td style='padding:5px 14px;font-size:12px;'>ACEITE DE GIRASOL LA CAMPECHANA X 900ML (12U)</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:600;'>2.520</td></tr><tr><td style='padding:5px 14px;font-size:12px;'>ACEITE DE GIRASOL LA CAMPECHANA X 1,5ML (12U)</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:600;'>1.440</td></tr></tbody></table>
@@ -258,24 +276,36 @@ tbody tr:hover{background:#f9f9f9;}
           <table style='width:100%;border-collapse:collapse;background:#eef3ff;border-radius:6px;border:1px solid #d0dcff;'><thead><tr style='background:#dde8ff;'><th style='padding:5px 14px;font-size:11px;color:#666;text-align:left;'>#Pedido</th><th style='padding:5px 14px;font-size:11px;color:#666;text-align:left;'>Cliente</th><th style='padding:5px 14px;font-size:11px;text-align:right;color:#666;'>Cantidad</th></tr></thead><tbody><tr><td style='padding:5px 14px;font-size:12px;font-weight:700;color:#3a86ff;'>#2563</td><td style='padding:5px 14px;font-size:12px;'>Lucas Sosa</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:700;color:#e09020;'>1.260</td></tr><tr><td style='padding:5px 14px;font-size:12px;font-weight:700;color:#3a86ff;'>#2525</td><td style='padding:5px 14px;font-size:12px;'>Tekila Drink</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:700;color:#e09020;'>2.520</td></tr></tbody></table>
         </div>
       </div></div>
+    </div><div class='card depprod-card' data-deposito='proyecto rojas' style='margin-bottom:16px;'>
+      <div class='card-hdr'>&#127970; Proyecto Rojas &mdash; 1 producto(s) distintos</div>
+      <div style='padding:8px 18px;'><div style='border-bottom:1px solid #f5f5f5;'>
+        <div onclick="toggleDepProd(3)" style='cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:7px 2px;font-size:13px;'>
+          <span style='flex:1;'>LECHE LA CAMPECHANA ENTERA CARTON X 1L (8U)</span>
+          <span style='color:#bbb;margin-right:10px;'>&#9654;</span>
+          <span style='font-weight:700;color:#3a86ff;'>14.976</span>
+        </div>
+        <div id='depprod-det-3' style='display:none;padding:0 0 8px 14px;'>
+          <table style='width:100%;border-collapse:collapse;background:#eef3ff;border-radius:6px;border:1px solid #d0dcff;'><thead><tr style='background:#dde8ff;'><th style='padding:5px 14px;font-size:11px;color:#666;text-align:left;'>#Pedido</th><th style='padding:5px 14px;font-size:11px;color:#666;text-align:left;'>Cliente</th><th style='padding:5px 14px;font-size:11px;text-align:right;color:#666;'>Cantidad</th></tr></thead><tbody><tr><td style='padding:5px 14px;font-size:12px;font-weight:700;color:#3a86ff;'>#2870</td><td style='padding:5px 14px;font-size:12px;'>Mayorista Roman, Ezequiel</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:700;color:#e09020;'>14.976</td></tr></tbody></table>
+        </div>
+      </div></div>
     </div><div class='card depprod-card' data-deposito='venta directa' style='margin-bottom:16px;'>
       <div class='card-hdr'>&#127970; Venta Directa &mdash; 2 producto(s) distintos</div>
       <div style='padding:8px 18px;'><div style='border-bottom:1px solid #f5f5f5;'>
-        <div onclick="toggleDepProd(3)" style='cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:7px 2px;font-size:13px;'>
+        <div onclick="toggleDepProd(4)" style='cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:7px 2px;font-size:13px;'>
           <span style='flex:1;'>BOLSAS DE AZUCAR X 50KG</span>
           <span style='color:#bbb;margin-right:10px;'>&#9654;</span>
           <span style='font-weight:700;color:#3a86ff;'>600</span>
         </div>
-        <div id='depprod-det-3' style='display:none;padding:0 0 8px 14px;'>
+        <div id='depprod-det-4' style='display:none;padding:0 0 8px 14px;'>
           <table style='width:100%;border-collapse:collapse;background:#eef3ff;border-radius:6px;border:1px solid #d0dcff;'><thead><tr style='background:#dde8ff;'><th style='padding:5px 14px;font-size:11px;color:#666;text-align:left;'>#Pedido</th><th style='padding:5px 14px;font-size:11px;color:#666;text-align:left;'>Cliente</th><th style='padding:5px 14px;font-size:11px;text-align:right;color:#666;'>Cantidad</th></tr></thead><tbody><tr><td style='padding:5px 14px;font-size:12px;font-weight:700;color:#3a86ff;'>#2860</td><td style='padding:5px 14px;font-size:12px;'>Productos Calex Mendoza</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:700;color:#e09020;'>600</td></tr></tbody></table>
         </div>
       </div><div style='border-bottom:1px solid #f5f5f5;'>
-        <div onclick="toggleDepProd(4)" style='cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:7px 2px;font-size:13px;'>
+        <div onclick="toggleDepProd(5)" style='cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:7px 2px;font-size:13px;'>
           <span style='flex:1;'>BOLSAS DE AZUCAR X 50KG AL PISO</span>
           <span style='color:#bbb;margin-right:10px;'>&#9654;</span>
           <span style='font-weight:700;color:#3a86ff;'>1.800</span>
         </div>
-        <div id='depprod-det-4' style='display:none;padding:0 0 8px 14px;'>
+        <div id='depprod-det-5' style='display:none;padding:0 0 8px 14px;'>
           <table style='width:100%;border-collapse:collapse;background:#eef3ff;border-radius:6px;border:1px solid #d0dcff;'><thead><tr style='background:#dde8ff;'><th style='padding:5px 14px;font-size:11px;color:#666;text-align:left;'>#Pedido</th><th style='padding:5px 14px;font-size:11px;color:#666;text-align:left;'>Cliente</th><th style='padding:5px 14px;font-size:11px;text-align:right;color:#666;'>Cantidad</th></tr></thead><tbody><tr><td style='padding:5px 14px;font-size:12px;font-weight:700;color:#3a86ff;'>#2752</td><td style='padding:5px 14px;font-size:12px;'>Cereales Dani, Maria Rosvinda Gutierres Zapata</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:700;color:#e09020;'>600</td></tr><tr><td style='padding:5px 14px;font-size:12px;font-weight:700;color:#3a86ff;'>#2641</td><td style='padding:5px 14px;font-size:12px;'>Jose Ferre</td><td style='padding:5px 14px;text-align:right;font-size:12px;font-weight:700;color:#e09020;'>1.200</td></tr></tbody></table>
         </div>
       </div></div>
@@ -284,7 +314,7 @@ tbody tr:hover{background:#f9f9f9;}
   </div>
 
 </div>
-<script>var OC_DATA={"2860":{"fecha":"2026-12-10","cliente":"Productos Calex Mendoza","vendedor":"Brian Pianovii","localidad":"general alvear - Mendoza","deposito":"Venta Directa","transporte":"Sin asignar","tipo":"Camión completo monoproducto","estado":"PENDIENTE","fprog":"","dom":"GENERAL ALVEAR - ALBOX Y PTE ILLIA","tel":"","items":[{"n":"BOLSAS DE AZUCAR X 50KG","c":600,"od":false}]},"2752":{"fecha":"2026-12-01","cliente":"Cereales Dani, Maria Rosvinda Gutierres Zapata","vendedor":"Diego Krañansky","localidad":"Lomas de Zamora - Buenos Aires","deposito":"Venta Directa","transporte":"Sin asignar","tipo":"Camión completo monoproducto","estado":"PROGRAMADO","fprog":"2026-12-11","dom":"9 de abril, salta 1778, Lomas de Zamora","tel":"","items":[{"n":"BOLSAS DE AZUCAR X 50KG AL PISO","c":600,"od":false}]},"2641":{"fecha":"2026-11-20","cliente":"Jose Ferre","vendedor":"Benjamin Touss","localidad":"tucuman - Tucumán","deposito":"Venta Directa","transporte":"Sin asignar","tipo":"Entrega directa","estado":"PROGRAMADO","fprog":"2026-12-11","dom":"los vallistas tucuman","tel":"","items":[{"n":"BOLSAS DE AZUCAR X 50KG AL PISO","c":1200,"od":false}]},"2563":{"fecha":"2026-11-17","cliente":"Lucas Sosa","vendedor":"Jonathan Perez","localidad":"Villa Lugano - Buenos Aires","deposito":"La tablada","transporte":"Sin asignar","tipo":"Retiro en Depósito","estado":"PROGRAMADO","fprog":"2026-12-11","dom":"Pola 3183","tel":"","items":[{"n":"ACEITE DE GIRASOL LA CAMPECHANA X 900ML (12U)","c":1260,"od":false}]},"2525":{"fecha":"2026-11-16","cliente":"Tekila Drink","vendedor":"Jonathan Perez","localidad":"La Matanza - Buenos Aires","deposito":"La tablada","transporte":"Sin asignar","tipo":"Retiro en Depósito","estado":"PROGRAMADO","fprog":"2026-12-11","dom":"Jose Hernandez 5506, ESQUINA ECHAURRI - LAFERRERE","tel":"","items":[{"n":"ACEITE DE GIRASOL LA CAMPECHANA X 900ML (12U)","c":2520,"od":false},{"n":"ACEITE DE GIRASOL LA CAMPECHANA X 1,5ML (12U)","c":1440,"od":false}]}};</script>
+<script>var OC_DATA={"2870":{"fecha":"2026-12-11","cliente":"Mayorista Roman, Ezequiel","vendedor":"Belen Manfrino","localidad":"Libertad - Buenos Aires","deposito":"Proyecto Rojas","transporte":"Sin asignar","tipo":"Camión completo monoproducto","estado":"PENDIENTE","fprog":"","dom":"Escobar 2341, Villa Spada, Libertad, Partido de Merlo, Buenos Aires, 1716, Argentina","tel":"","items":[{"n":"LECHE LA CAMPECHANA ENTERA CARTON X 1L (8U)","c":14976,"od":false}]},"2860":{"fecha":"2026-12-10","cliente":"Productos Calex Mendoza","vendedor":"Brian Pianovii","localidad":"general alvear - Mendoza","deposito":"Venta Directa","transporte":"Sin asignar","tipo":"Camión completo monoproducto","estado":"PENDIENTE","fprog":"","dom":"GENERAL ALVEAR - ALBOX Y PTE ILLIA","tel":"","items":[{"n":"BOLSAS DE AZUCAR X 50KG","c":600,"od":false}]},"2752":{"fecha":"2026-12-01","cliente":"Cereales Dani, Maria Rosvinda Gutierres Zapata","vendedor":"Diego Krañansky","localidad":"Lomas de Zamora - Buenos Aires","deposito":"Venta Directa","transporte":"Sin asignar","tipo":"Camión completo monoproducto","estado":"PROGRAMADO","fprog":"2026-12-11","dom":"9 de abril, salta 1778, Lomas de Zamora","tel":"","items":[{"n":"BOLSAS DE AZUCAR X 50KG AL PISO","c":600,"od":false}]},"2641":{"fecha":"2026-11-20","cliente":"Jose Ferre","vendedor":"Benjamin Touss","localidad":"tucuman - Tucumán","deposito":"Venta Directa","transporte":"Sin asignar","tipo":"Entrega directa","estado":"PROGRAMADO","fprog":"2026-12-11","dom":"los vallistas tucuman","tel":"","items":[{"n":"BOLSAS DE AZUCAR X 50KG AL PISO","c":1200,"od":false}]},"2563":{"fecha":"2026-11-17","cliente":"Lucas Sosa","vendedor":"Jonathan Perez","localidad":"Villa Lugano - Buenos Aires","deposito":"La tablada","transporte":"Sin asignar","tipo":"Retiro en Depósito","estado":"PROGRAMADO","fprog":"2026-12-11","dom":"Pola 3183","tel":"","items":[{"n":"ACEITE DE GIRASOL LA CAMPECHANA X 900ML (12U)","c":1260,"od":false}]},"2525":{"fecha":"2026-11-16","cliente":"Tekila Drink","vendedor":"Jonathan Perez","localidad":"La Matanza - Buenos Aires","deposito":"La tablada","transporte":"Sin asignar","tipo":"Retiro en Depósito","estado":"PROGRAMADO","fprog":"2026-12-11","dom":"Jose Hernandez 5506, ESQUINA ECHAURRI - LAFERRERE","tel":"","items":[{"n":"ACEITE DE GIRASOL LA CAMPECHANA X 900ML (12U)","c":2520,"od":false},{"n":"ACEITE DE GIRASOL LA CAMPECHANA X 1,5ML (12U)","c":1440,"od":false}]}};</script>
 <script>
 function toggleCard(id,card){
   var b=document.getElementById(id);
@@ -442,7 +472,7 @@ function toggleTheme(){
   applyTheme(cur);
 }
 applyTheme(document.documentElement.getAttribute('data-theme')||'light');
-var PRODUCTOS=[{n:'BOLSAS DE AZUCAR X 50KG',s:-598},{n:'ACEITE DE GIRASOL LA CAMPECHANA X 900ML (12U)',s:0},{n:'ACEITE DE GIRASOL LA CAMPECHANA X 1,5ML (12U)',s:0},{n:'BOLSAS DE AZUCAR X 50KG AL PISO',s:0},{n:'ACEITE DE GIRASOL LA CAMPECHANA X 5LTS (4U)',s:0},{n:'ACEITE DE GIRASOL GOYE X 1,5ML (12U)',s:0},{n:'HARINA PARA FASON',s:-100590},{n:'ACEITE DE GIRASOL PURO SOL X 900ML (12U)',s:0},{n:'ACEITE DE GIRASOL GOYE 4L (4U)',s:0},{n:'ACEITE DE GIRASOL GOURMET X 900ML (12U)',s:0},{n:'ACEITE DE GIRASOL GIRASOLES X 900ML (12U)',s:0},{n:'FIDEOS TIRABUZON LA CAMPECHANA X 500grs (15u)',s:0},{n:'FIDEOS SPAGHETTI LA CAMPECHANA X 500grs (20u)',s:0},{n:'FIDEOS RIGATTI LA CAMPECHANA X 500grs (15u)',s:0},{n:'DULCE DE LECHE REPOSTERO LA CAMPECHANA X 10kgs',s:0},{n:'FIDEOS MOSTACHOL LA CAMPECHANA X 500grs (15u)',s:0},{n:'ACEITE DE GIRASOL GOYE X 900ML (12U)',s:0},{n:'ACEITE DE GIRASOL LA CAMPECHANA 4L (4U)',s:0},{n:'ACEITE DE GIRASOL EL ARGENTINO X 900ML (12U)',s:0},{n:'AZUCAR DON ANDRES X 1KG',s:0},{n:'ACEITE DE GIRASOL DON JOSE X5L',s:0},{n:'ACEITE DE GIRASOL PURO SOL X 5LTS (4U)',s:0},{n:'ACEITE DE GIRASOL BONANZA X 900ML (12U)',s:0},{n:'DULCE DE LECHE REPOSTERO LA CAMPECHANA X 4kgs',s:0},{n:'LECHE LA CAMPECHANA DESCREMADA CARTON X 1L (8U)',s:0},{n:'TOMATE TRITURADO LA CAMPECHANA X 950grs (8u)',s:0},{n:'DULCE DE LECHE REPOSTERO LA CAMPECHANA X 400grs (12u)',s:0},{n:'ARROZ LA CAMPECHANA 5/0 LARGO FINO X 500GR (10 UNIDADES)',s:0},{n:'PURE DE TOMATE LA CAMPECHANA X 520grs (12u)',s:0},{n:'LECHE ENTERA REINA DEL PRADO X 1 LTS (8 UNIDADES)',s:0},{n:'YERBA MATE LA CAMPECHANA X 500G',s:0},{n:'AZUCAR LA CAMPECHANA X 1KG',s:0},{n:'LECHE LA CAMPECHANA ENTERA CARTON X 1L (8U)',s:0},{n:'ARROZ LA CAMPECHANA 4/0 LARGO FINO X 1KG (10 UNIDADES)',s:0},{n:'HARINA 000 LA CAMPECHANA X 1KG',s:0},{n:'ARROZ LA CAMPECHANA 5/0 LARGO FINO X 1KG (10 UNIDADES)',s:0},{n:'POTE + TAPA PARA DDL La Campechana',s:53628},{n:'DULCE DE LECHE FAMILIAR LA CAMPECHANA X 400grs (12u)',s:662},{n:'CAJA PARA DDL LA CAMPECHANA FAMILIAR X400GRS PARA 12 POTES',s:1453},{n:'ETIQUETAS BALDE DDL LA CAMPECHANA 4KGS',s:8352},{n:'ETIQUETAS BALDE DDL LA CAMPECHANA 10KGS',s:6641},{n:'BALDE PARA 5KGS (4LT) DDL ',s:940},{n:'BALDE PARA 10KGS DDL (8LTS)',s:1181},{n:'CAJA PARA DDL LA CAMPECHANA REPOSTERO X400GRS PARA 12 POTES',s:500},{n:'TAPA DE ALUMINIO Ø 88MM para pote DDL',s:24936},];
+var PRODUCTOS=[{n:'BOLSAS DE AZUCAR X 50KG',s:-598},{n:'ACEITE DE GIRASOL LA CAMPECHANA X 1,5ML (12U)',s:0},{n:'ACEITE DE GIRASOL LA CAMPECHANA X 900ML (12U)',s:0},{n:'LECHE LA CAMPECHANA ENTERA CARTON X 1L (8U)',s:0},{n:'BOLSAS DE AZUCAR X 50KG AL PISO',s:0},{n:'ACEITE DE GIRASOL GIRASOLES X 900ML (12U)',s:0},{n:'HARINA PARA FASON',s:-100590},{n:'ACEITE DE GIRASOL LA CAMPECHANA X 5LTS (4U)',s:0},{n:'ACEITE DE GIRASOL PURO SOL X 900ML (12U)',s:0},{n:'ACEITE DE GIRASOL GOYE 4L (4U)',s:0},{n:'ACEITE DE GIRASOL GOURMET X 900ML (12U)',s:0},{n:'ACEITE DE GIRASOL LA CAMPECHANA 4L (4U)',s:0},{n:'FIDEOS TIRABUZON LA CAMPECHANA X 500grs (15u)',s:0},{n:'FIDEOS SPAGHETTI LA CAMPECHANA X 500grs (20u)',s:0},{n:'FIDEOS MOSTACHOL LA CAMPECHANA X 500grs (15u)',s:0},{n:'FIDEOS RIGATTI LA CAMPECHANA X 500grs (15u)',s:0},{n:'AZUCAR DON ANDRES X 1KG',s:0},{n:'ACEITE DE GIRASOL GOYE X 900ML (12U)',s:0},{n:'DULCE DE LECHE REPOSTERO LA CAMPECHANA X 10kgs',s:0},{n:'ACEITE DE GIRASOL DON JOSE X5L',s:0},{n:'ACEITE DE GIRASOL EL ARGENTINO X 900ML (12U)',s:0},{n:'ACEITE DE GIRASOL GOYE X 1,5ML (12U)',s:0},{n:'ACEITE DE GIRASOL PURO SOL X 5LTS (4U)',s:0},{n:'ACEITE DE GIRASOL BONANZA X 900ML (12U)',s:0},{n:'ARROZ LA CAMPECHANA 5/0 LARGO FINO X 1KG (10 UNIDADES)',s:0},{n:'DULCE DE LECHE REPOSTERO LA CAMPECHANA X 4kgs',s:0},{n:'TOMATE TRITURADO LA CAMPECHANA X 950grs (8u)',s:0},{n:'DULCE DE LECHE REPOSTERO LA CAMPECHANA X 400grs (12u)',s:0},{n:'ARROZ LA CAMPECHANA 5/0 LARGO FINO X 500GR (10 UNIDADES)',s:0},{n:'PURE DE TOMATE LA CAMPECHANA X 520grs (12u)',s:0},{n:'AZUCAR LA CAMPECHANA X 1KG',s:0},{n:'LECHE ENTERA REINA DEL PRADO X 1 LTS (8 UNIDADES)',s:0},{n:'HARINA 000 LA CAMPECHANA X 1KG',s:0},{n:'ARROZ LA CAMPECHANA 4/0 LARGO FINO X 1KG (10 UNIDADES)',s:0},{n:'YERBA MATE LA CAMPECHANA X 500G',s:0},{n:'LECHE LA CAMPECHANA DESCREMADA CARTON X 1L (8U)',s:0},{n:'POTE + TAPA PARA DDL La Campechana',s:53628},{n:'DULCE DE LECHE FAMILIAR LA CAMPECHANA X 400grs (12u)',s:662},{n:'CAJA PARA DDL LA CAMPECHANA FAMILIAR X400GRS PARA 12 POTES',s:1453},{n:'ETIQUETAS BALDE DDL LA CAMPECHANA 4KGS',s:8352},{n:'ETIQUETAS BALDE DDL LA CAMPECHANA 10KGS',s:6641},{n:'BALDE PARA 5KGS (4LT) DDL ',s:940},{n:'BALDE PARA 10KGS DDL (8LTS)',s:1181},{n:'CAJA PARA DDL LA CAMPECHANA REPOSTERO X400GRS PARA 12 POTES',s:500},{n:'TAPA DE ALUMINIO Ø 88MM para pote DDL',s:24936},];
 var _ctrlData={};
 var _soloDiff=false;
 var _ocultarCero=true;
